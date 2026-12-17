@@ -1,0 +1,6 @@
+{
+  "name": "@aletheia/demo-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic sample API with injectable faults for Aletheia AI testing"
+}

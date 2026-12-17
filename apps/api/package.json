@@ -1,0 +1,6 @@
+{
+  "name": "@aletheia/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aletheia AI NestJS product API, ingestion, and workers (E1)"
+}

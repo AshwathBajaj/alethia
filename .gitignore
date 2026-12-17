@@ -1,0 +1,45 @@
+# Environment & secrets (Guardrail G4)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Node / Angular / NestJS
+node_modules/
+dist/
+build/
+.angular/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Docker / Infra / Local data
+postgres-data/
+redis-data/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

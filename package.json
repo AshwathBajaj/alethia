@@ -1,0 +1,15 @@
+{
+  "name": "aletheia-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aletheia AI multi-tenant SaaS for debugging and root-cause investigation",
+  "workspaces": [
+    "apps/web",
+    "apps/api",
+    "samples/demo-api"
+  ],
+  "scripts": {
+    "infra:up": "docker compose -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infra/docker-compose.yml down"
+  }
+}
